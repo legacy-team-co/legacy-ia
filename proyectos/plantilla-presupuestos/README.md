@@ -47,11 +47,13 @@ La plantilla respeta la estructura del formato original fila por fila. Así cual
 
 Las tres tienen el mismo esquema y los mismos cálculos. Lo único que cambia es el diseño.
 
-| | A · Sobria | B · De marca | C · Amarilla |
+| | A · Sobria | B · Herramienta, oscura | C · Herramienta, amarilla |
 |---|---|---|---|
-| Idea | Un documento limpio, en blanco y negro | Las líneas y el ritmo de las presentaciones de Legacy | La franja de color del original, ahora en el amarillo de Legacy |
+| Idea | Un documento limpio, en blanco y negro | Una herramienta de Excel profesional, con franja de título y tarjetas | La misma lógica de herramienta, con el amarillo de Legacy como color principal |
 | Letra | Courier New | Poppins Medium | Poppins Medium |
-| Color | Solo negro | Negro con líneas amarillas | Amarillo en el encabezado de la tabla, la franja del producto y el total |
+| Color | Solo negro | Carbón para el título, la tabla y el total. Amarillo claro en la franja del producto | Amarillo en la tabla y el total. Amarillo claro en la franja del producto |
+
+Las opciones B y C toman como referencia el diseño de las herramientas que construyen firmas de consultoría en Excel. Usan una franja o encabezado con el color principal, los datos agrupados en tarjetas con marco fino y fondo suave, la tabla con encabezado de color y el total destacado. La parte interna queda en su propio bloque a la derecha.
 
 <p align="center">
   <img src="vistas/cliente_A.png" alt="Opción A" width="260">
@@ -98,7 +100,7 @@ plantilla-presupuestos/
 ## Para regenerar una opción
 
 ```bash
-python3 scripts/build_plantilla.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_B.xlsx B
+python3 scripts/build_plantilla.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_B.xlsx B ../../marca/logos/logo_legacy_blanco.png
 ```
 
 Las opciones B y C necesitan Poppins instalada en el computador donde se abre el Excel. Está en `marca/tipografia/`. El PDF que se envía al cliente ya la lleva incluida.
