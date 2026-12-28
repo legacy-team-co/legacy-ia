@@ -15,7 +15,7 @@
 
 | Proyecto | Descripción | Estado |
 |---|---|---|
-| [Plantilla de presupuestos](proyectos/plantilla-presupuestos/) | Plantilla estándar para la elaboración de presupuestos, con cuatro propuestas de diseño | En revisión |
+| [Plantilla de presupuestos](proyectos/plantilla-presupuestos/) | Plantilla estándar para la elaboración de presupuestos, con tres propuestas de diseño | En revisión |
 | [Plan de acción](proyectos/plan-de-accion/) | Plan de trabajo de IA por frentes, con cronograma | Versión 3 |
 
 ## Estructura
