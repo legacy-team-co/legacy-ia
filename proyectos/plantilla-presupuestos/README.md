@@ -47,13 +47,13 @@ La plantilla respeta la estructura del formato original fila por fila. Así cual
 
 Las tres tienen el mismo esquema y los mismos cálculos. Lo único que cambia es el diseño.
 
-| | A · Sobria | B · Herramienta, oscura | C · Herramienta, amarilla |
+| | A · Sobria | B · Herramienta | C · Formal |
 |---|---|---|---|
-| Idea | Un documento limpio, en blanco y negro | Una herramienta de Excel profesional, con franja de título y tarjetas | La misma lógica de herramienta, con el amarillo de Legacy como color principal |
-| Letra | Courier New | Poppins Medium | Poppins Medium |
-| Color | Solo negro | Carbón para el título, la tabla y el total. Amarillo claro en la franja del producto | Amarillo en la tabla y el total. Amarillo claro en la franja del producto |
+| Idea | Un documento limpio, en blanco y negro | Una herramienta de Excel profesional, con franja de título, tarjetas y encabezados de color | Cada dato en su recuadro, como una factura o un formulario oficial |
+| Letra | Courier New | Poppins Medium | Arial |
+| Color | Solo negro | Carbón para el título, la tabla y el total, con la franja del producto en amarillo claro | Recuadros negros finos y amarillo muy claro en las etiquetas |
 
-Las opciones B y C toman como referencia el diseño de las herramientas que construyen firmas de consultoría en Excel. Usan una franja o encabezado con el color principal, los datos agrupados en tarjetas con marco fino y fondo suave, la tabla con encabezado de color y el total destacado. La parte interna queda en su propio bloque a la derecha.
+La opción B toma como referencia el diseño de las herramientas que construyen firmas de consultoría en Excel. Tiene una variante con el amarillo de Legacy como color principal, en `plantillas/variantes/`.
 
 <p align="center">
   <img src="vistas/cliente_A.png" alt="Opción A" width="260">
@@ -91,7 +91,7 @@ flowchart LR
 ```
 plantilla-presupuestos/
 ├── original/      El formato de Pedro, sin cambios
-├── plantillas/    Las tres opciones en Excel y el PDF para comparar
+├── plantillas/    Las tres opciones en Excel, el PDF para comparar y las variantes
 ├── vistas/        Imágenes de cada opción
 ├── scripts/       El programa que genera las plantillas
 └── docs/          Entorno y flujo de trabajo (en construcción)
@@ -99,11 +99,14 @@ plantilla-presupuestos/
 
 ## Para regenerar una opción
 
+Las opciones A y B salen de `build_plantilla.py` y la C de `build_plantilla_formal.py`.
+
 ```bash
 python3 scripts/build_plantilla.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_B.xlsx B ../../marca/logos/logo_legacy_blanco.png
+python3 scripts/build_plantilla_formal.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_C.xlsx
 ```
 
-Las opciones B y C necesitan Poppins instalada en el computador donde se abre el Excel. Está en `marca/tipografia/`. El PDF que se envía al cliente ya la lleva incluida.
+La opción B necesita Poppins instalada en el computador donde se abre el Excel. Está en `marca/tipografia/`. El PDF que se envía al cliente ya la lleva incluida.
 
 ## Lo que sigue
 
