@@ -4,6 +4,10 @@ Requisitos para que Legacy Sports pueda vender experiencias que incluyan servici
 
 > Este documento separa hechos (con fuente), inferencias y supuestos. No reemplaza la validación con la Cámara de Comercio de Bogotá ni una asesoría legal.
 
+## Situación actual
+
+Legacy Sports no está inscrita en el Registro Nacional de Turismo.
+
 ## Qué es y por qué aplica
 
 | | |

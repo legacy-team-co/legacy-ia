@@ -10,6 +10,6 @@ Proyecto para estructurar y formalizar la línea de experiencias de Legacy Sport
 
 | Componente | Estado |
 |---|---|
-| Registro Nacional de Turismo | Requisitos identificados. Pendiente definir la categoría y validar con la Cámara de Comercio |
+| Registro Nacional de Turismo | Legacy no está inscrita. Requisitos identificados, pendiente definir la categoría y validar con la Cámara de Comercio |
 | Oferta consolidada | Por estructurar |
 | Página web | Por iniciar |
