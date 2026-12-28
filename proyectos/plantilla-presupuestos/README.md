@@ -138,7 +138,7 @@ python3 scripts/build_plantilla_formal.py ../../marca/logos/logo_legacy_color_tr
 
 ## Diligenciamiento asistido en Claude
 
-El camino asistido funciona con dos piezas. La skill `presupuestos-legacy` llena la plantilla oficial a partir de los insumos y entrega el Excel con un resumen de totales, margen, supuestos y datos faltantes. El proyecto **Presupuestos Legacy** en Claude reúne las instrucciones, la plantilla y las reglas.
+El camino asistido funciona con dos piezas. La skill `presupuestos-legacy` llena la plantilla oficial a partir de los insumos y entrega el Excel con un resumen de totales, margen, supuestos y datos faltantes. El proyecto **Presupuestos Legacy** en Claude reúne las instrucciones, la plantilla y las reglas. El acceso a ambos está restringido a los usuarios definidos en `docs/entorno.md`.
 
 | Recurso | Ubicación |
 |---|---|
@@ -151,5 +151,5 @@ El camino asistido funciona con dos piezas. La skill `presupuestos-legacy` llena
 - [ ] Selección de la propuesta de diseño.
 - [x] Documentación del flujo de trabajo y del entorno.
 - [x] Skill de diligenciamiento asistido.
-- [ ] Creación del proyecto en Claude y habilitación de la skill.
+- [ ] Creación del proyecto en Claude y carga de la skill en las cuentas de los usuarios definidos.
 - [ ] Confirmación de las decisiones pendientes en `docs/entorno.md`.

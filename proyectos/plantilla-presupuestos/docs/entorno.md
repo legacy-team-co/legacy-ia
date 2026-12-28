@@ -24,7 +24,8 @@ Define cómo se elaboran los presupuestos con Claude y qué decisiones siguen ab
 
 | Tema | Definición actual | Estado |
 |---|---|---|
-| Usuarios | Dirección general y liderazgo de estrategia de IA | Definido |
+| Usuarios | Dirección general y liderazgo de estrategia de IA, únicamente | Definido |
+| Acceso a la skill y al proyecto | Restringido a los usuarios definidos. La skill se agrega en la cuenta de cada uno y no se habilita para la organización | Definido |
 | Diseño de la plantilla | Opción C, formal | Supuesto, sujeto a selección final |
 | Margen objetivo general | 25% | Supuesto |
 | Ítems con margen del 30% | Sin regla escrita | Por confirmar |
