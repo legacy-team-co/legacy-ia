@@ -1,0 +1,112 @@
+<p align="center">
+  <img src="vistas/cliente_B.png" alt="Vista de la plantilla, opción B" width="520">
+</p>
+
+<h1 align="center">Plantilla de presupuestos</h1>
+
+<p align="center">
+  La plantilla con la que Legacy arma sus presupuestos.<br>
+  Conserva el esquema del formato que diseñó Pedro y lo lleva a un diseño de marca.
+</p>
+
+---
+
+## En una línea
+
+Una sola hoja de Excel. A la izquierda está lo que ve el cliente y a la derecha lo que es solo de Legacy. El PDF que se envía sale únicamente con la parte del cliente.
+
+## El esquema de Pedro
+
+La plantilla respeta la estructura del formato original fila por fila. Así cualquiera que ya lo usaba lo reconoce de inmediato.
+
+| Filas | Bloque | Columnas A a I, lo que ve el cliente | Columnas K a M, solo Legacy |
+|---|---|---|---|
+| 1 a 2 | Logo | Logo de Legacy | |
+| 3 a 5 | Encabezado | Título, número, cotización y fecha | |
+| 6 | Legacy | Razón social, NIT y contacto | |
+| 7 | Cliente | Nombre del cliente | |
+| 9 a 12 | Proyecto | Producto, fecha, ciudad y gerente de proyecto | |
+| 13 | Tabla | Ítem, descripción, cantidad, días, valor unitario y total | Precio sugerido, costo unitario y costo total |
+| 14 | Producto | Franja con el nombre del producto | |
+| 15 en adelante | Ítems | Una fila por ítem, las que haga falta | El costo de cada ítem |
+| Justo después | Totales | Subtotal, comisión de agencia, total antes de impuestos, IVA y total | Costos, utilidad y margen |
+| Al lado | Observaciones | Notas para el cliente | |
+
+### Cálculos
+
+| Concepto | Fórmula |
+|---|---|
+| Total por ítem | Valor unitario × cantidad × días |
+| Comisión de agencia | 10% del subtotal |
+| IVA | 19% del total antes de impuestos |
+| Precio sugerido | Costo unitario ÷ 0,75, o ÷ 0,7 en los ítems que así lo tenían en el original |
+| Utilidad | Total antes de impuestos − costos |
+| Margen | Utilidad ÷ total antes de impuestos |
+
+## Las tres opciones
+
+Las tres tienen el mismo esquema y los mismos cálculos. Lo único que cambia es el diseño.
+
+| | A · Sobria | B · De marca | C · Amarilla |
+|---|---|---|---|
+| Idea | Un documento limpio, en blanco y negro | Las líneas y el ritmo de las presentaciones de Legacy | La franja de color del original, ahora en el amarillo de Legacy |
+| Letra | Courier New | Poppins Medium | Poppins Medium |
+| Color | Solo negro | Negro con líneas amarillas | Amarillo en el encabezado de la tabla, la franja del producto y el total |
+
+<p align="center">
+  <img src="vistas/cliente_A.png" alt="Opción A" width="260">
+  <img src="vistas/cliente_B.png" alt="Opción B" width="260">
+  <img src="vistas/cliente_C.png" alt="Opción C" width="260">
+</p>
+
+Así se ve la hoja completa mientras se trabaja, con la parte interna a la derecha.
+
+<p align="center">
+  <img src="vistas/trabajo_B.png" alt="Vista de trabajo, opción B" width="780">
+</p>
+
+## Cómo se usa
+
+```mermaid
+flowchart LR
+    A[Nuevo presupuesto] --> B[Llenar encabezado y datos del cliente]
+    B --> C[Agregar los ítems con su costo]
+    C --> D{¿El margen está bien?}
+    D -- No --> C
+    D -- Sí --> E[Exportar a PDF]
+    E --> F[Enviar al cliente]
+```
+
+1. Se abre una copia de la plantilla escogida.
+2. Se llenan el encabezado y los datos del cliente y del proyecto.
+3. Se agrega un ítem por fila. Si se necesitan más filas, se insertan dentro de la tabla y los totales se ajustan solos.
+4. En las columnas K a M se escribe el costo de cada ítem y se revisa el margen.
+5. Se exporta a PDF. Solo sale la parte del cliente, porque el área de impresión llega hasta la columna I.
+6. Al cliente se le envía el PDF y nunca el Excel, porque el Excel lleva los costos.
+
+## Carpetas
+
+```
+plantilla-presupuestos/
+├── original/      El formato de Pedro, sin cambios
+├── plantillas/    Las tres opciones en Excel y el PDF para comparar
+├── vistas/        Imágenes de cada opción
+├── scripts/       El programa que genera las plantillas
+└── docs/          Entorno y flujo de trabajo (en construcción)
+```
+
+## Para regenerar una opción
+
+```bash
+python3 scripts/build_plantilla.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_B.xlsx B
+```
+
+Las opciones B y C necesitan Poppins instalada en el computador donde se abre el Excel. Está en `marca/tipografia/`. El PDF que se envía al cliente ya la lleva incluida.
+
+## Lo que sigue
+
+- [ ] Pedro escoge una opción.
+- [ ] Definir el entorno y el flujo de trabajo en `docs/`.
+- [ ] Llenado automático desde la plantilla.
+- [ ] Llenado desde el chat con Claude.
+- [ ] Subir a OneDrive o GitHub cuando haya acceso.
