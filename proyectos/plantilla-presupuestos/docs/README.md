@@ -1,3 +1,5 @@
-# Flujo de trabajo
+# Flujo de trabajo y entorno
 
-Documentación en preparación. Esta sección describirá los usuarios de la plantilla, el entorno de uso, los insumos requeridos, los entregables, el proceso de revisión y el almacenamiento de los archivos.
+| Documento | Contenido |
+|---|---|
+| [entorno.md](entorno.md) | Definición del entorno de diligenciamiento asistido: usuarios, insumos, herramientas, revisión y decisiones pendientes |

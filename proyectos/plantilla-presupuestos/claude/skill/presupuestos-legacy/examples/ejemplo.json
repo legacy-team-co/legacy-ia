@@ -1,0 +1,19 @@
+{
+  "numero": 1,
+  "cotizacion": "C602",
+  "fecha": "2026-12-22",
+  "cliente": "BETPLAY",
+  "producto": "EXP. PARTIDO COL VS CHILE",
+  "fecha_evento": "NOVIEMBRE 2026",
+  "ciudad": "CALI",
+  "gerente": "Gerente de proyecto",
+  "observaciones": "",
+  "margen_objetivo": 0.25,
+  "items": [
+    {"item": 2, "descripcion": "Vuelos Bog - Cali - Bog (equipo BetPlay)", "cantidad": 6, "dias": 1, "costo_unitario": 1500000, "valor_unitario": 1990000},
+    {"item": 5, "descripcion": "Hotel - habitaciones Sencillas una noche", "cantidad": 6, "dias": 1, "costo_unitario": 325000, "valor_unitario": 560000},
+    {"item": 7, "descripcion": "Alimentación e hidratación (Grupo Cali). Incluye almuerzo y estadio. Experiencia VIP", "cantidad": 20, "dias": 1, "costo_unitario": 230000, "valor_unitario": 300000, "margen_objetivo": 0.30},
+    {"item": 8, "descripcion": "Transportes Grupo completo en Cali", "cantidad": 1, "dias": 1, "costo_unitario": 1312500, "valor_unitario": 2100000, "margen_objetivo": 0.30},
+    {"item": 9, "descripcion": "Equipo Logístico y atención", "cantidad": 1, "dias": 1, "costo_unitario": 3200000, "valor_unitario": 4500000, "margen_objetivo": 0.30}
+  ]
+}

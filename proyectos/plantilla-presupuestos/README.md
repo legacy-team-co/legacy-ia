@@ -118,7 +118,8 @@ plantilla-presupuestos/
 ├── plantillas/    Propuestas en Excel, comparativo en PDF y variantes
 ├── vistas/        Imágenes de referencia de cada propuesta
 ├── scripts/       Generadores de las plantillas
-└── docs/          Documentación del flujo de trabajo
+├── claude/        Skill y configuración del proyecto en Claude
+└── docs/          Entorno y decisiones del flujo de trabajo
 ```
 
 ## Requisitos
@@ -135,8 +136,20 @@ python3 scripts/build_plantilla.py ../../marca/logos/logo_legacy_color_transp.pn
 python3 scripts/build_plantilla_formal.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_C.xlsx
 ```
 
+## Diligenciamiento asistido en Claude
+
+El camino asistido funciona con dos piezas. La skill `presupuestos-legacy` llena la plantilla oficial a partir de los insumos y entrega el Excel con un resumen de totales, margen, supuestos y datos faltantes. El proyecto **Presupuestos Legacy** en Claude reúne las instrucciones, la plantilla y las reglas.
+
+| Recurso | Ubicación |
+|---|---|
+| Skill | `claude/skill/presupuestos-legacy/` |
+| Configuración del proyecto | `claude/proyecto/instrucciones.md` |
+| Entorno y decisiones pendientes | `docs/entorno.md` |
+
 ## Próximos pasos
 
 - [ ] Selección de la propuesta de diseño.
-- [ ] Documentación del flujo de trabajo en `docs/`.
-- [ ] Definición y configuración del entorno de diligenciamiento asistido en Claude.
+- [x] Documentación del flujo de trabajo y del entorno.
+- [x] Skill de diligenciamiento asistido.
+- [ ] Creación del proyecto en Claude y habilitación de la skill.
+- [ ] Confirmación de las decisiones pendientes en `docs/entorno.md`.
