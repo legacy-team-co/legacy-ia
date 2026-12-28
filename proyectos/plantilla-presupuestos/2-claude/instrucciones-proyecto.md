@@ -6,9 +6,9 @@ Instrucciones para crear y configurar el proyecto de Claude donde se elaboran lo
 
 1. En Claude, crear un proyecto nuevo con el nombre **Presupuestos Legacy**.
 2. Copiar el texto de la sección *Instrucciones del proyecto* en el campo de instrucciones.
-3. Cargar como archivos del proyecto la plantilla vigente (`plantillas/Presupuesto_LSC_opcion_C.xlsx`) y las reglas (`claude/skill/presupuestos-legacy/references/reglas.md`).
-4. Agregar la skill `presupuestos-legacy` en la cuenta de cada usuario definido en `docs/entorno.md`. La skill es de uso restringido y no se habilita para toda la organización.
-5. Compartir el proyecto únicamente con los usuarios definidos en `docs/entorno.md`.
+3. Cargar como archivos del proyecto la plantilla vigente (`1-plantillas/Presupuesto_LSC_opcion_C.xlsx`) y las reglas (`2-claude/presupuestos-legacy/references/reglas.md`).
+4. Agregar la skill, con el archivo `presupuestos-legacy.skill` de esta carpeta, en la cuenta de cada usuario definido en `3-documentacion/flujo-y-entorno.md`. La skill es de uso restringido y no se habilita para toda la organización.
+5. Compartir el proyecto únicamente con los usuarios definidos en `3-documentacion/flujo-y-entorno.md`.
 
 ## Instrucciones del proyecto
 
