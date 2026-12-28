@@ -17,6 +17,7 @@
 |---|---|---|
 | [Plantilla de presupuestos](proyectos/plantilla-presupuestos/) | Plantilla estándar para la elaboración de presupuestos, con tres propuestas de diseño | En revisión |
 | [Plan de acción](proyectos/plan-de-accion/) | Plan de trabajo de IA por frentes, con cronograma | Versión 3 |
+| [Experiencias](proyectos/experiencias/) | Formalización de la línea de experiencias: RNT, oferta y página web | En curso |
 
 ## Estructura
 
@@ -27,7 +28,8 @@ legacy-ia/
 │   └── tipografia/
 └── proyectos/
     ├── plantilla-presupuestos/
-    └── plan-de-accion/
+    ├── plan-de-accion/
+    └── experiencias/
 ```
 
 ## Convenciones
