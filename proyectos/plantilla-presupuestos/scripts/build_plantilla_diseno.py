@@ -1,6 +1,6 @@
 """Opción D de la plantilla de presupuesto: la más trabajada en diseño.
 
-Mismo esquema y mismas fórmulas del formato original de Pedro. Una línea amarilla vertical recorre el documento
+Mismo esquema y mismas fórmulas del formato original de Legacy. Una línea amarilla vertical recorre el documento
 por la izquierda, el título y el cliente van grandes y el total cierra en amarillo.
 Usa Century Gothic, que viene con Office en Windows y Mac, para que se vea igual en cualquier computador.
 Uso: python3 build_plantilla_diseno.py <logo> <salida.xlsx>

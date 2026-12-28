@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="marca/logos/logo_legacy_color_transp.png" alt="Legacy Sports" width="160">
+  <img src="marca/logos/logo_legacy_color_transp.png" alt="Legacy Sports" width="150">
 </p>
 
-<h1 align="center">Legacy · IA</h1>
+<h1 align="center">Legacy IA</h1>
 
 <p align="center">
-  Los proyectos con los que la IA entra a la forma de trabajar de Legacy Sports.<br>
-  Cada carpeta es un proyecto, con sus archivos, su historia y su forma de uso.
+  Repositorio de los proyectos de inteligencia artificial de Legacy Sports.<br>
+  Reúne las herramientas, plantillas y planes con los que la IA se integra a la operación de la agencia.
 </p>
 
 ---
 
 ## Proyectos
 
-| Proyecto | Qué es | Estado |
+| Proyecto | Descripción | Estado |
 |---|---|---|
-| [Plantilla de presupuestos](proyectos/plantilla-presupuestos/) | La nueva plantilla de presupuesto de Legacy, con el esquema del formato de Pedro y cuatro opciones de diseño | En revisión con Pedro |
-| [Plan de acción](proyectos/plan-de-accion/) | El plan de IA de Legacy con sus tres frentes y el Gantt | v3, diciembre de 2026 |
+| [Plantilla de presupuestos](proyectos/plantilla-presupuestos/) | Plantilla estándar para la elaboración de presupuestos, con cuatro propuestas de diseño | En revisión |
+| [Plan de acción](proyectos/plan-de-accion/) | Plan de trabajo de IA por frentes, con cronograma | Versión 3 |
 
-## Cómo está organizado
+## Estructura
 
 ```
 legacy-ia/
-├── marca/                      Logos y tipografía de Legacy, para todos los proyectos
+├── marca/                      Recursos de marca compartidos
 │   ├── logos/
 │   └── tipografia/
 └── proyectos/
@@ -30,13 +30,9 @@ legacy-ia/
     └── plan-de-accion/
 ```
 
-## Reglas de la casa
+## Convenciones
 
-- Un proyecto por carpeta dentro de `proyectos/`, con su propio README.
-- Lo que es de marca vive en `marca/` y no se copia dentro de cada proyecto.
-- Los archivos originales se guardan sin tocar en `original/`, para poder volver a ellos.
-- Cada cambio entra con un commit que diga qué se hizo y por qué.
-
-## Dónde vive
-
-Por ahora este repositorio está en local. Se sube al GitHub de Legacy o al OneDrive de Male cuando haya acceso.
+- Cada proyecto vive en su propia carpeta dentro de `proyectos/` y tiene un README que explica su propósito, su contenido y su uso.
+- Los recursos de marca se mantienen únicamente en `marca/` y los proyectos los referencian desde allí.
+- Los archivos de origen se conservan sin modificaciones en la carpeta `original/` de cada proyecto.
+- Cada cambio se registra con un commit que describe qué se modificó y con qué propósito.

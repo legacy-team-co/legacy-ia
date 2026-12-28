@@ -1,4 +1,4 @@
-"""Plantilla de presupuesto Legacy, con el esquema del formato original de Pedro.
+"""Plantilla de presupuesto Legacy, con el esquema del formato original de Legacy.
 
 Una sola hoja. Columnas A a I = lo que ve el cliente (área de impresión).
 Columnas K a M = parte interna (precio sugerido, costos, utilidad y margen), fuera del área de impresión.

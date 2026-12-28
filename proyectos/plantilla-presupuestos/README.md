@@ -1,36 +1,36 @@
 <p align="center">
-  <img src="vistas/cliente_D.png" alt="Vista de la plantilla, opción D" width="520">
+  <img src="vistas/cliente_D.png" alt="Plantilla de presupuesto, opción D" width="500">
 </p>
 
 <h1 align="center">Plantilla de presupuestos</h1>
 
 <p align="center">
-  La plantilla con la que Legacy arma sus presupuestos.<br>
-  Conserva el esquema del formato que diseñó Pedro y lo presenta en cuatro diseños para escoger.
+  Plantilla estándar para la elaboración de presupuestos en Legacy Sports.<br>
+  Conserva la estructura del formato vigente y la presenta en cuatro propuestas de diseño.
 </p>
 
 ---
 
-## En una línea
+## Resumen
 
-Una sola hoja de Excel. A la izquierda está lo que ve el cliente y a la derecha lo que es solo de Legacy. El PDF que se envía sale únicamente con la parte del cliente.
+La plantilla funciona en una sola hoja de Excel. Las columnas A a I contienen la información para el cliente y las columnas K a M la información de uso interno. El área de impresión está limitada a la parte del cliente, de modo que el PDF que se envía nunca incluye costos ni márgenes.
 
-## El esquema de Pedro
+## Estructura
 
-La plantilla respeta la estructura del formato original fila por fila. Así cualquiera que ya lo usaba lo reconoce de inmediato.
+La plantilla mantiene, fila por fila, la estructura del formato vigente. Esto facilita la adopción por parte del equipo.
 
-| Filas | Bloque | Columnas A a I, lo que ve el cliente | Columnas K a M, solo Legacy |
+| Filas | Bloque | Columnas A a I · Cliente | Columnas K a M · Uso interno |
 |---|---|---|---|
-| 1 a 2 | Logo | Logo de Legacy | |
+| 1 a 2 | Logo | Logo de Legacy Sports | |
 | 3 a 5 | Encabezado | Título, número, cotización y fecha | |
-| 6 | Legacy | Razón social, NIT y contacto | |
+| 6 | Empresa | Razón social, NIT y contacto | |
 | 7 | Cliente | Nombre del cliente | |
 | 9 a 12 | Proyecto | Producto, fecha, ciudad y gerente de proyecto | |
 | 13 | Tabla | Ítem, descripción, cantidad, días, valor unitario y total | Precio sugerido, costo unitario y costo total |
 | 14 | Producto | Franja con el nombre del producto | |
-| 15 en adelante | Ítems | Una fila por ítem, las que haga falta | El costo de cada ítem |
-| Justo después | Totales | Subtotal, comisión de agencia, total antes de impuestos, IVA y total | Costos, utilidad y margen |
-| Al lado | Observaciones | Notas para el cliente | |
+| 15 en adelante | Ítems | Una fila por ítem, según se requiera | Costo de cada ítem |
+| A continuación | Totales | Subtotal, comisión de agencia, total antes de impuestos, IVA y total | Costos, utilidad y margen |
+| Al lado de los totales | Observaciones | Notas para el cliente | |
 
 ### Cálculos
 
@@ -39,21 +39,21 @@ La plantilla respeta la estructura del formato original fila por fila. Así cual
 | Total por ítem | Valor unitario × cantidad × días |
 | Comisión de agencia | 10% del subtotal |
 | IVA | 19% del total antes de impuestos |
-| Precio sugerido | Costo unitario ÷ 0,75, o ÷ 0,7 en los ítems que así lo tenían en el original |
+| Precio sugerido | Costo unitario ÷ 0,75. En los ítems con margen objetivo del 30%, costo unitario ÷ 0,7 |
 | Utilidad | Total antes de impuestos − costos |
 | Margen | Utilidad ÷ total antes de impuestos |
 
-## Las cuatro opciones
+## Propuestas de diseño
 
-Las cuatro tienen el mismo esquema y los mismos cálculos. Lo único que cambia es el diseño.
+Las cuatro propuestas comparten la misma estructura y los mismos cálculos. Difieren únicamente en su tratamiento visual.
 
-| | A · Sobria | B · Herramienta | C · Formal | D · Diseño |
+| | A · Sobria | B · Herramienta | C · Formal | D · Editorial |
 |---|---|---|---|---|
-| Idea | Un documento limpio, en blanco y negro | Una herramienta de Excel profesional, con franja de título, tarjetas y encabezados de color | Cada dato en su recuadro, como una factura o un formulario oficial | La más editorial, con mucho aire, título y cliente grandes y una línea amarilla vertical que recorre el documento |
-| Letra | Courier New | Poppins Medium | Arial | Century Gothic |
-| Color | Solo negro | Carbón para el título, la tabla y el total, con la franja del producto en amarillo claro | Recuadros negros finos y amarillo muy claro en las etiquetas | Negro, con el amarillo en la línea vertical, el nombre del producto y el total |
+| Concepto | Documento limpio en blanco y negro | Herramienta de Excel con franja de título, bloques de información y encabezados de color | Cada campo en un recuadro, con la lógica de una factura o un formulario oficial | Composición amplia, con jerarquía tipográfica marcada y una línea vertical de acento |
+| Tipografía | Courier New | Poppins Medium | Arial | Century Gothic |
+| Color | Negro | Carbón, con el nombre del producto sobre amarillo claro | Recuadros negros y etiquetas en amarillo claro | Negro, con acentos en el amarillo de la marca |
 
-La opción B toma como referencia el diseño de las herramientas que construyen firmas de consultoría en Excel. Tiene una variante con el amarillo de Legacy como color principal, en `plantillas/variantes/`.
+La propuesta B tiene una variante con el amarillo de la marca como color principal, disponible en `plantillas/variantes/`.
 
 <p align="center">
   <img src="vistas/cliente_A.png" alt="Opción A" width="200">
@@ -62,45 +62,50 @@ La opción B toma como referencia el diseño de las herramientas que construyen 
   <img src="vistas/cliente_D.png" alt="Opción D" width="200">
 </p>
 
-Así se ve la hoja completa mientras se trabaja, con la parte interna a la derecha.
+Vista completa de la hoja de trabajo, con el bloque de uso interno a la derecha.
 
 <p align="center">
-  <img src="vistas/trabajo_B.png" alt="Vista de trabajo, opción B" width="780">
+  <img src="vistas/trabajo_B.png" alt="Hoja de trabajo, opción B" width="780">
 </p>
 
-## Cómo se usa
+## Uso
 
 ```mermaid
 flowchart LR
-    A[Nuevo presupuesto] --> B[Llenar encabezado y datos del cliente]
-    B --> C[Agregar los ítems con su costo]
-    C --> D{¿El margen está bien?}
-    D -- No --> C
-    D -- Sí --> E[Exportar a PDF]
-    E --> F[Enviar al cliente]
+    A[Nuevo presupuesto] --> B[Datos del cliente y del proyecto]
+    B --> C[Ítems y costos]
+    C --> D{Revisión de margen}
+    D -- Ajustar --> C
+    D -- Aprobado --> E[Exportación a PDF]
+    E --> F[Envío al cliente]
 ```
 
-1. Se abre una copia de la plantilla escogida.
-2. Se llenan el encabezado y los datos del cliente y del proyecto.
-3. Se agrega un ítem por fila. Si se necesitan más filas, se insertan dentro de la tabla y los totales se ajustan solos.
-4. En las columnas K a M se escribe el costo de cada ítem y se revisa el margen.
-5. Se exporta a PDF. Solo sale la parte del cliente, porque el área de impresión llega hasta la columna I.
-6. Al cliente se le envía el PDF y nunca el Excel, porque el Excel lleva los costos.
+1. Crear una copia de la plantilla seleccionada.
+2. Completar el encabezado y los datos del cliente y del proyecto.
+3. Registrar un ítem por fila. Si se requieren más filas, se insertan dentro de la tabla y los totales se actualizan automáticamente.
+4. Registrar el costo unitario de cada ítem en el bloque de uso interno y revisar el margen.
+5. Exportar a PDF. El área de impresión incluye solo la información para el cliente.
+6. Enviar al cliente únicamente el PDF. El archivo de Excel contiene información de costos y es de uso interno.
 
-## Carpetas
+## Contenido de la carpeta
 
 ```
 plantilla-presupuestos/
-├── original/      El formato de Pedro, sin cambios
-├── plantillas/    Las cuatro opciones en Excel, el PDF para comparar y las variantes
-├── vistas/        Imágenes de cada opción
-├── scripts/       El programa que genera las plantillas
-└── docs/          Entorno y flujo de trabajo (en construcción)
+├── original/      Formato vigente, sin modificaciones
+├── plantillas/    Propuestas en Excel, comparativo en PDF y variantes
+├── vistas/        Imágenes de referencia de cada propuesta
+├── scripts/       Generadores de las plantillas
+└── docs/          Documentación del flujo de trabajo
 ```
 
-## Para regenerar una opción
+## Requisitos
 
-Las opciones A y B salen de `build_plantilla.py`, la C de `build_plantilla_formal.py` y la D de `build_plantilla_diseno.py`.
+- Microsoft Excel para Windows o Mac.
+- La propuesta B requiere la tipografía Poppins instalada en el equipo, disponible en `marca/tipografia/`. Excel no incorpora las tipografías dentro del archivo. Las propuestas A, C y D usan tipografías incluidas en Office.
+
+## Generación de las plantillas
+
+Las propuestas A y B se generan con `build_plantilla.py`, la C con `build_plantilla_formal.py` y la D con `build_plantilla_diseno.py`.
 
 ```bash
 python3 scripts/build_plantilla.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_B.xlsx B ../../marca/logos/logo_legacy_blanco.png
@@ -108,12 +113,9 @@ python3 scripts/build_plantilla_formal.py ../../marca/logos/logo_legacy_color_tr
 python3 scripts/build_plantilla_diseno.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_D.xlsx
 ```
 
-La opción B necesita Poppins instalada en el computador donde se abre el Excel, porque Excel no guarda la letra dentro del archivo. Está en `marca/tipografia/`. Las opciones A, C y D usan letras que vienen con Office, así que se ven igual en cualquier computador.
+## Próximos pasos
 
-## Lo que sigue
-
-- [ ] Pedro escoge una opción.
-- [ ] Definir el entorno y el flujo de trabajo en `docs/`.
-- [ ] Llenado automático desde la plantilla.
-- [ ] Llenado desde el chat con Claude.
-- [ ] Subir a OneDrive o GitHub cuando haya acceso.
+- [ ] Selección de la propuesta de diseño.
+- [ ] Documentación del flujo de trabajo en `docs/`.
+- [ ] Diligenciamiento asistido desde la plantilla.
+- [ ] Diligenciamiento asistido desde Claude.

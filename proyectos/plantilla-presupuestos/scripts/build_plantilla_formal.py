@@ -1,6 +1,6 @@
 """Opción formal de la plantilla de presupuesto: cada dato en su recuadro, como una factura o un formulario oficial.
 
-Mismo esquema y mismas fórmulas del formato original de Pedro.
+Mismo esquema y mismas fórmulas del formato original de Legacy.
 Uso: python3 build_plantilla_formal.py <logo> <salida.xlsx>
 """
 import sys, datetime as dt

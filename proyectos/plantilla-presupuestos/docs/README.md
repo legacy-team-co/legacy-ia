@@ -1,3 +1,3 @@
-# Entorno y flujo de trabajo
+# Flujo de trabajo
 
-En construcción. Aquí va a quedar quién usa la plantilla, desde dónde, con qué insumos, qué entrega, quién revisa y dónde se guardan los archivos.
+Documentación en preparación. Esta sección describirá los usuarios de la plantilla, el entorno de uso, los insumos requeridos, los entregables, el proceso de revisión y el almacenamiento de los archivos.
