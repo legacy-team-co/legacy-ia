@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="vistas/cliente_B.png" alt="Vista de la plantilla, opción B" width="520">
+  <img src="vistas/cliente_D.png" alt="Vista de la plantilla, opción D" width="520">
 </p>
 
 <h1 align="center">Plantilla de presupuestos</h1>
 
 <p align="center">
   La plantilla con la que Legacy arma sus presupuestos.<br>
-  Conserva el esquema del formato que diseñó Pedro y lo lleva a un diseño de marca.
+  Conserva el esquema del formato que diseñó Pedro y lo presenta en cuatro diseños para escoger.
 </p>
 
 ---
@@ -43,22 +43,23 @@ La plantilla respeta la estructura del formato original fila por fila. Así cual
 | Utilidad | Total antes de impuestos − costos |
 | Margen | Utilidad ÷ total antes de impuestos |
 
-## Las tres opciones
+## Las cuatro opciones
 
-Las tres tienen el mismo esquema y los mismos cálculos. Lo único que cambia es el diseño.
+Las cuatro tienen el mismo esquema y los mismos cálculos. Lo único que cambia es el diseño.
 
-| | A · Sobria | B · Herramienta | C · Formal |
-|---|---|---|---|
-| Idea | Un documento limpio, en blanco y negro | Una herramienta de Excel profesional, con franja de título, tarjetas y encabezados de color | Cada dato en su recuadro, como una factura o un formulario oficial |
-| Letra | Courier New | Poppins Medium | Arial |
-| Color | Solo negro | Carbón para el título, la tabla y el total, con la franja del producto en amarillo claro | Recuadros negros finos y amarillo muy claro en las etiquetas |
+| | A · Sobria | B · Herramienta | C · Formal | D · Diseño |
+|---|---|---|---|---|
+| Idea | Un documento limpio, en blanco y negro | Una herramienta de Excel profesional, con franja de título, tarjetas y encabezados de color | Cada dato en su recuadro, como una factura o un formulario oficial | La más editorial, con mucho aire, título y cliente grandes y una línea amarilla vertical que recorre el documento |
+| Letra | Courier New | Poppins Medium | Arial | Century Gothic |
+| Color | Solo negro | Carbón para el título, la tabla y el total, con la franja del producto en amarillo claro | Recuadros negros finos y amarillo muy claro en las etiquetas | Negro, con el amarillo en la línea vertical, el nombre del producto y el total |
 
 La opción B toma como referencia el diseño de las herramientas que construyen firmas de consultoría en Excel. Tiene una variante con el amarillo de Legacy como color principal, en `plantillas/variantes/`.
 
 <p align="center">
-  <img src="vistas/cliente_A.png" alt="Opción A" width="260">
-  <img src="vistas/cliente_B.png" alt="Opción B" width="260">
-  <img src="vistas/cliente_C.png" alt="Opción C" width="260">
+  <img src="vistas/cliente_A.png" alt="Opción A" width="200">
+  <img src="vistas/cliente_B.png" alt="Opción B" width="200">
+  <img src="vistas/cliente_C.png" alt="Opción C" width="200">
+  <img src="vistas/cliente_D.png" alt="Opción D" width="200">
 </p>
 
 Así se ve la hoja completa mientras se trabaja, con la parte interna a la derecha.
@@ -91,7 +92,7 @@ flowchart LR
 ```
 plantilla-presupuestos/
 ├── original/      El formato de Pedro, sin cambios
-├── plantillas/    Las tres opciones en Excel, el PDF para comparar y las variantes
+├── plantillas/    Las cuatro opciones en Excel, el PDF para comparar y las variantes
 ├── vistas/        Imágenes de cada opción
 ├── scripts/       El programa que genera las plantillas
 └── docs/          Entorno y flujo de trabajo (en construcción)
@@ -99,14 +100,15 @@ plantilla-presupuestos/
 
 ## Para regenerar una opción
 
-Las opciones A y B salen de `build_plantilla.py` y la C de `build_plantilla_formal.py`.
+Las opciones A y B salen de `build_plantilla.py`, la C de `build_plantilla_formal.py` y la D de `build_plantilla_diseno.py`.
 
 ```bash
 python3 scripts/build_plantilla.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_B.xlsx B ../../marca/logos/logo_legacy_blanco.png
 python3 scripts/build_plantilla_formal.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_C.xlsx
+python3 scripts/build_plantilla_diseno.py ../../marca/logos/logo_legacy_color_transp.png plantillas/Presupuesto_LSC_opcion_D.xlsx
 ```
 
-La opción B necesita Poppins instalada en el computador donde se abre el Excel. Está en `marca/tipografia/`. El PDF que se envía al cliente ya la lleva incluida.
+La opción B necesita Poppins instalada en el computador donde se abre el Excel, porque Excel no guarda la letra dentro del archivo. Está en `marca/tipografia/`. Las opciones A, C y D usan letras que vienen con Office, así que se ven igual en cualquier computador.
 
 ## Lo que sigue
 

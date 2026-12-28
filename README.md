@@ -15,7 +15,7 @@
 
 | Proyecto | Qué es | Estado |
 |---|---|---|
-| [Plantilla de presupuestos](proyectos/plantilla-presupuestos/) | La nueva plantilla de presupuesto de Legacy, con el esquema del formato de Pedro y tres opciones de diseño | En revisión con Pedro |
+| [Plantilla de presupuestos](proyectos/plantilla-presupuestos/) | La nueva plantilla de presupuesto de Legacy, con el esquema del formato de Pedro y cuatro opciones de diseño | En revisión con Pedro |
 | [Plan de acción](proyectos/plan-de-accion/) | El plan de IA de Legacy con sus tres frentes y el Gantt | v3, diciembre de 2026 |
 
 ## Cómo está organizado
