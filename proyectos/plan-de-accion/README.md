@@ -6,7 +6,7 @@ Plan de trabajo de IA de Legacy Sports, consolidado en una tabla maestra con su 
 
 | Archivo | Descripción |
 |---|---|
-| `Plan_IA_Legacy_v4_cierre.xlsx` | Versión de cierre de 2026. 23 tareas en tres frentes, con responsable, fechas, estado y cronograma semanal desde el 28 de diciembre hasta finales de enero |
+| `Plan_IA_Legacy_v4_cierre.xlsx` | Versión de cierre de 2026. 24 tareas en tres frentes, con responsable, fechas, estado y cronograma semanal desde el 28 de diciembre hasta finales de enero |
 
 Las versiones anteriores están en el historial del repositorio.
 
@@ -15,7 +15,7 @@ Las versiones anteriores están en el historial del repositorio.
 | Bloque | Tareas |
 |---|---|
 | Cierre de 2026 | Dashboard, formulario de viaje, directorio de proveedores, inventario de fuentes, carpetas y permisos, plantilla de presupuestos, página web y oferta de experiencias, RNT, demo de WSC, campaña de Ximena, plan e informe de cierre |
-| Enero de 2027 | Repositorio audiovisual, reporte de redes de Nu, cuentas de redes, metodología de medición de patrocinios, alianzas con agencias, AWS, Salesforce y Fanbase, ideación para Instagram |
+| Enero de 2027 | Conexión de Slack, repositorio audiovisual, reporte de redes de Nu, cuentas de redes, metodología de medición de patrocinios, alianzas con agencias, AWS, Salesforce y Fanbase, ideación para Instagram |
 
 ## Frentes de trabajo
 
